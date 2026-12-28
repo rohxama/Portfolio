@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Rohama Salfi — Frontend Engineer</title>
+    <meta
+      name="description"
+      content="Rohama Salfi, frontend engineer in Lahore, Pakistan. Browse my websites, web apps and dashboards."
+    />
+    <meta name="theme-color" content="#abdfff" />
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="preload" href="assets/day.webp" as="image" />
+    <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/serif.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="assets/reel.js"></script>
+    <script defer src="assets/clouds.js"></script>
+    <script defer src="assets/sky-pixels.js"></script>
+    <script defer src="assets/cursor-lens.js"></script>
+    <script defer src="assets/magnet.js"></script>
+    <script defer src="assets/workflow-viewer.js"></script>
+    <script defer src="projects.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="wall" aria-hidden="true">
+      <div class="sky">
+        <div class="day"></div>
+        <div class="evening"></div>
+        <div class="midnight"></div>
+      </div>
+      <div class="glints"></div>
+    </div>
+    <header>
+      <a class="brand" href="./"
+        ><img src="assets/mark.svg" width="51" height="44" alt="" />Rohama Salfi</a
+      >
+      <nav class="actions" aria-label="Main">
+        <button id="about" aria-haspopup="dialog">About me</button>
+        <a class="resume" href="assets/resume.pdf" target="_blank" rel="noopener">Résumé</a>
+        <button id="theme" class="glass round" aria-label="Switch to dark mode" title="Switch to dark mode"></button>
+        <button id="contact" class="dark" data-icon="mail" aria-haspopup="dialog">Contact</button>
+      </nav>
+    </header>
+    <main>
+      <section class="intro">
+        <h1>
+          Hey, I’m
+          <em
+            >Rohama<svg viewBox="0 0 240 22" aria-hidden="true">
+              <path
+                d="M3 18Q85 -1 235 7Q181 7 135 17"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="3.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              /></svg
+          ></em>
+        </h1>
+        <p>I build things for the web <span>with a little extra personality</span></p>
+      </section>
+      <section id="collection" aria-label="Project collections"></section>
+      <noscript
+        >Enable JavaScript to browse the folders. You can reach me at
+        <a href="mailto:rohxama@gmail.com">rohxama@gmail.com</a>.</noscript
+      >
+    </main>
+    <footer class="links">
+      <button class="mobile-about" aria-haspopup="dialog">About me</button>
+      <a href="https://github.com/rohxama">GitHub</a>
+      <a href="https://www.linkedin.com/in/rohxmx/">LinkedIn</a>
+      <a href="https://www.instagram.com/rohxmx/">Instagram</a>
+    </footer>
+    <dialog id="project-dialog" aria-labelledby="heading">
+      <button class="close round" aria-label="Close" data-icon="close"></button>
+      <div id="panel"></div>
+    </dialog>
+    <dialog class="workflow-viewer" id="workflow-viewer" aria-labelledby="workflow-heading">
+      <h2 class="sr" id="workflow-heading"></h2>
+      <div class="workflow-toolbar">
+        <button type="button" class="round" data-zoom="out" data-icon="minus" aria-label="Zoom out" title="Zoom out"></button>
+        <span class="workflow-zoom">100%</span>
+        <button type="button" class="round" data-zoom="in" data-icon="plus" aria-label="Zoom in" title="Zoom in"></button>
+        <button type="button" class="round" data-zoom="reset" data-icon="reset" aria-label="Reset zoom" title="Reset zoom"></button>
+        <button type="button" class="close round" data-icon="close" aria-label="Close workflow" title="Close workflow" autofocus></button>
+      </div>
+      <div class="workflow-stage">
+        <img class="workflow-image" alt="" width="3200" height="2000" draggable="false" />
+        <p class="workflow-status" role="status"></p>
+      </div>
+    </dialog>
+  </body>
+</html>
